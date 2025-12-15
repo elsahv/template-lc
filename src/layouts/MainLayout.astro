@@ -1,0 +1,34 @@
+---
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+import { SITE_TITLE, SITE_DESCRIPTION } from "../constants";
+import "../styles/global.css";
+const { title = "Articles, Stores & Tutorials for Tech People" } = Astro.props;
+
+interface Props {
+  title?: string;
+}
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={SITE_DESCRIPTION} />
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.0/flowbite.js"
+      integrity="sha512-BJ/5sR2hFxQTKin/55JQCcMTObShDBAmVjL/3NR/MVcrhyOazJjAgvROem03+HYyGw16SVdSfoWCFGr9syxAKA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"></script>
+    <title>{SITE_TITLE} - {title}</title>
+    <link rel="icon" type="image/svg+xml" href="/images/coyote.png" />
+  </head>
+
+  <body class="bg-parchment">
+    <Header />
+    <slot />
+    <Footer />
+  </body>
+</html>
