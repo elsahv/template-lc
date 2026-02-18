@@ -7,10 +7,10 @@ const { frontmatter } = Astro.props;
   <div id="markdown-post" class="text-lg text-carribean">
     <div class="">
       <div
-        id="flex "
-        class="bg- text-parchment mt-5 2xl:p-5 flex 2xl:flex-row flex-col dropshadow-3xl"
+        id="grid "
+        class="bg- text- mt-5 2xl:p-5 grid lg:grid-cols-3 grid-cols-1 dropshadow-3xl"
       >
-        <div id="sq1" class="">
+        <div id="sq1" class="col-span-1">
           <div class="mt-5 p-5 m-1 flex flex-col h-full">
             <h2 class="pt-5 py-2 mt-5 font-bold text-4xl">
               {frontmatter.title}
@@ -30,19 +30,19 @@ const { frontmatter } = Astro.props;
             </div>
           </div>
         </div>
-        <div id="sq2" class="">
+        <div id="sq2" class="lg:col-span-2 col-span-1">
           <a href={frontmatter.websiteUrl}>
             <img
               src={frontmatter.image.url}
               alt=""
-              class="sq-styles hover:opacity-80 p-[25px] h-[800px] w-[1300px]"
+              class="hover:opacity-80 p-[25px]"
             />
           </a>
         </div>
       </div>
 
-      <div id="wrapper" class="right-0 mt-5 p-5">
-        <div id="container" class="bg- 2xl:pl-[570px] pl-[200PX] lg:pr-[200px]">
+      <div id="wrapper" class="flex lg:justify-end mt-5 p-5">
+        <div id="container" class="bg mr-1 lg:pr-5 md:pl-[250px] w-3/4">
           <slot />
         </div>
       </div>

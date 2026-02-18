@@ -1,17 +1,18 @@
 ---
 id: 1
 layout: ../../layouts/MarkdownPostLayout.astro
-title: "EH-Portfolio"
-websiteNumber: "02"
+title: "post 6"
+tag: "02"
 pubDate: 2022-07-01
-testItem1: "A developer/ story brand writing portfolio."
+testItem1: "Small-business website for HoveyRoofing"
 category1: "category1"
 category2: "category2"
 author: "Astro Learner"
 image:
-  url: "https://dl.dropboxusercontent.com/scl/fi/7a3l8ubz95eom7np54z39/2-23-25.png?rlkey=l0v1smbmzd7vqdpyt7mh708xh&st=qfq5tc9z&dl=0"
+  url: "https://images.pexels.com/photos/109391/pexels-photo-109391.jpeg?_gl=1*burhaf*_ga*MTA5MDE3MzI2MS4xNzU4MjUwMDM4*_ga_8JE65Q40S6*czE3NzEzMTU2NjMkbzMwJGcxJHQxNzcxMzE1NjgzJGo0MCRsMCRoMA.."
+
   alt: "The full Astro logo."
-websiteUrl: "https://elsahovey.com"
+websiteUrl: "https://hoveyroofing.com"
 githubUrl: "https://github.com/elsahv/-the-running-quail"
 tags: ["astro", "blogging", "learning in public"]
 ---
@@ -28,3 +29,4 @@ tags: ["astro", "blogging", "learning in public"]
 
 Share the backstory of how the website came into existence. This could include the inspiration behind its creation, the individuals or team involved, and any challenges or obstacles they faced in bringing it to life.
 <br><br>
+https://www.dropbox.com/scl/fi/79o1xauq8q67aqyuve8nz/jake10.jpg?rlkey=sbgww46ujx3223asi0k9pk78n&st=ytdetmsi&dl=0

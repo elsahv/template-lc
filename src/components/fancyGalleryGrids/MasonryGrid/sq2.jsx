@@ -3,7 +3,7 @@ const Sq2 = () => {
     <div id="sq2" className="bg- 2xl:mt-0 mt-[50px] ">
       <div id="img-wrapper" className="">
         <img
-          src="https://dl.dropboxusercontent.com/scl/fi/zdvqgpkxstz9g3vr5k70l/1-2-25-rq.png?rlkey=nnsad2qpj4i0e3bti5gkqy8gf&st=czai5y3y&dl=0"
+          src="https://dl.dropboxusercontent.com/scl/fi/nigfp4pbcvdodviomrfi7/20190424_161837.jpg?rlkey=t224ozbddusn8ixqy1wcx2i9a&st=86rfo3d1&dl=0"
           alt=""
           className="sq-styles"
         />
@@ -17,3 +17,4 @@ const Sq2 = () => {
 };
 
 export default Sq2;
+ 

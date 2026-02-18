@@ -1,19 +1,17 @@
 ---
 id: 1
 layout: ../../layouts/MarkdownPostLayout.astro
-title: "LC-templates"
-websiteNumber: "02"
+tag: "02"
+title: "post2"
 pubDate: 2022-07-01
-testItem1: "A web design subscription service for small business owners and creatives- focuses on landing pages and content"
+testItem1: "A developer/ story brand writing portfolio."
 category1: "category1"
 category2: "category2"
-btn1: "business"
-btn2: "astro"
 author: "Astro Learner"
 image:
-  url: "https://dl.dropboxusercontent.com/scl/fi/g23z3n6u9joennznyqxc4/lc-9-20-24.png?rlkey=q75joo6od6ixkfoxr9q57kfkb&st=cfnmoz5g&dl=0"
+  url: "https://images.pexels.com/photos/1643403/pexels-photo-1643403.jpeg?_gl=1*ozi19k*_ga*MTA5MDE3MzI2MS4xNzU4MjUwMDM4*_ga_8JE65Q40S6*czE3NzEzMTU2NjMkbzMwJGcxJHQxNzcxMzE1NjgzJGo0MCRsMCRoMA.."
   alt: "The full Astro logo."
-websiteUrl: "https://laughingcoyote.dev"
+websiteUrl: "https://elsahovey.com"
 githubUrl: "https://github.com/elsahv/-the-running-quail"
 tags: ["astro", "blogging", "learning in public"]
 ---

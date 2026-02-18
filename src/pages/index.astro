@@ -1,41 +1,46 @@
 ---
+import Card from "../components/shared/Card.astro";
 import MainLayout from "../layouts/MainLayout.astro";
-import Hero from "../components/sections/Hero.astro";
-import WhatsIncluded from "../components/sections/WhatsIncluded.astro";
-import BuildAuthority from "../components/sections/BuildAuthority.astro";
-import AddressKeyProblem from "../components/sections/AddressKeyProblem.astro";
-import AIDA from "../components/sections/AIDA.astro";
-import HowItWorks from "../components/sections/HowItWorks.astro";
-import SocialProof from "../components/sections/SocialProof.astro";
-import ContactMe from "../components/sections/ContactMe.astro";
+const myWebsites = await Astro.glob("./websites/*.md");
 ---
 
+<!-- ?? NEW INDEX POST LAYOUT   2/17/26-->
 <MainLayout>
-  <Hero />
-  <!-- !COME BACK BUILD AUTHORITY -->
-  <BuildAuthority />
-  <!-- !COME BACK TO AFTER FINALIZE LANDING PG CONTENT AND SECTIONS V-->
-  <!-- <SubjectsBanner
-    title="Laughing Coyote Dev offers..."
-    item1="Address Key Problem"
-    item2="social-proof/ AboutSection2"
-    item3="about-pg cta"x
-    item4="web-dev cta"
-  /> -->
-  <!-- !COME BACK TO AFTER FINALIZE LANDING PG CONTENT AND SECTIONS ^-->
-
-  <!-- TODO: ADDRESS KEY PROBLEM -->
-  <AddressKeyProblem />
-  <!-- TODO: AIDA CONTENT v -->
-  <AIDA />
-  <!-- TODO: How it Works(THE PROCESS) V-->
-  <HowItWorks />
-  <!-- TODO: SOCIAL PROOF V-->
-  <SocialProof />
-  <!-- TODO: WHATS INCLUDED CTA V-->
-  <!-- TODO: PRICING/ PKGS CTA V-->
-  <WhatsIncluded />
-  <!-- TODO: new CONTACT cta, IS THIS FOR ME? FAQ v-->
-  <ContactMe />
-  <!-- TODO: new CONTACT cta, IS THIS FOR ME? FAQ ^-->
+  <div id="wrapper" class="">
+    <div id="container" class="">
+      <div id="grid" class="grid 2xl:grid-cols-2 grid-cols-1">
+        <div id="sq1-wrapper" class="bg- pl-5 pt-5 fixed left-0 col-span-1">
+          <img
+            src="https://dl.dropboxusercontent.com/scl/fi/79o1xauq8q67aqyuve8nz/jake10.jpg?rlkey=sbgww46ujx3223asi0k9pk78n&st=w2x256c7&dl=0"
+            alt=""
+            id="hero-img"
+            class="h-[885px] border border-munsell ml-4"
+          />
+          <div class="bg- text-right text-xl pt-1">
+            <h1 class="font-semibold">The Running Quail-</h1>
+            <p class="opacity-90">a Morongo Basin Community</p>
+          </div>
+        </div>
+        <div
+          id="sq2"
+          class="bg- col-span-2 pr-5 mr-5 md:absolute relative right-0 md:w-3/5 w-full no-scrollbar md:overflow-y-scroll overflow-x-hidden"
+        >
+          <div
+            id="posts-grid"
+            class="grid 2xl:grid-cols-2 grid-cols-1 gap-x-9 gap-y-5 px-5 m-5"
+          >
+            {
+              myWebsites.map((work) => (
+                <Card
+                  title={work.frontmatter.title}
+                  image={work.frontmatter.image.url}
+                  url={work.url}
+                />
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </MainLayout>

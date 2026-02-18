@@ -1,17 +1,18 @@
 ---
 id: 1
 layout: ../../layouts/MarkdownPostLayout.astro
-title: "The Running Quail"
-websiteNumber: "02"
+title: "post 5"
+tag: "02"
 pubDate: 2022-07-01
-testItem1: "A collection of jt experiences. Eventually invite locals to participate"
+testItem1: "Small-business website for HoveyRoofing"
 category1: "category1"
 category2: "category2"
 author: "Astro Learner"
 image:
-  url: "https://dl.dropboxusercontent.com/scl/fi/zdvqgpkxstz9g3vr5k70l/1-2-25-rq.png?rlkey=nnsad2qpj4i0e3bti5gkqy8gf&st=46k5gk9p&dl=0"
+  url: "https://dl.dropboxusercontent.com/scl/fi/kaa5bep35gsmpa1plvzhu/jtphoto13.jpg?rlkey=gd3x1liaemb3sw2shafcx1bua&st=0e8tvr6p&dl=0"
+
   alt: "The full Astro logo."
-websiteUrl: "https://therunningquail.com"
+websiteUrl: "https://hoveyroofing.com"
 githubUrl: "https://github.com/elsahv/-the-running-quail"
 tags: ["astro", "blogging", "learning in public"]
 ---

@@ -3,7 +3,7 @@ import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import { SITE_TITLE, SITE_DESCRIPTION } from "../constants";
 import "../styles/global.css";
-const { title = "Articles, Stores & Tutorials for Tech People" } = Astro.props;
+const { title = "A Morongo Basin Community  " } = Astro.props;
 
 interface Props {
   title?: string;
@@ -26,9 +26,11 @@ interface Props {
     <link rel="icon" type="image/svg+xml" href="/images/coyote.png" />
   </head>
 
-  <body class="bg-parchment">
+  <body class="bg-">
     <Header />
-    <slot />
-    <Footer />
+    <main class="lg:mx-5 mt-[50px]">
+      <slot />
+    </main>
+    <!-- <Footer /> -->
   </body>
 </html>

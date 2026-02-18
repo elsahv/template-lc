@@ -1,109 +1,39 @@
 ---
-import CenterPageBanner from "../components/shared/CenterPageBanner.astro";
-// import AboutSection2 from "../components/shared/AboutSection2.astro";
 import MainLayout from "../layouts/MainLayout.astro";
-import MainGoals from "../components/MainGoals.astro";
-// import SubjectsBanner from "../components/SubjectsBanner.astro";
-import AboutSection1 from "../components/shared/AboutSection1.astro";
-import ContactMe from "../components/sections/ContactMe.astro";
 ---
 
-<!-- ?CONSIDER --><!-- 
-💻 Workflow Example
-Client signs up + fills onboarding form
-
-You select a base layout or start custom in Astro
-
-Pull in dynamic elements (e.g. AboutSection2 slider, gallery) using React
-
-Deploy using Astro’s built-in static site generation (e.g. to Netlify, Vercel, or Cloudflare Pages)
-
-Offer updates via Git-based workflow (or connect to a CMS like Sanity or Contentful)
- 
-
-
-A. *LC SERVICES- Website Design: Crafting visually appealing and user-friendly website layouts.
-    -## Full-Stack Development: Combining front-end and back-end development skills to create complete web solutions. 
-B. - Web Application Development: Developing interactive web applications to perform specific tasks or provide services.
-    
-- API Development: Creating application programming interfaces (APIs) to enable communication between different software systems or services.
-    
-- Website Maintenance and Support: Providing ongoing updates, security patches, and technical assistance to ensure website reliability and performance.
-    
-- Search Engine Optimization (SEO): Optimizing websites to improve visibility and ranking on search engine results pages.
-    
-- Performance Optimization: Enhancing website speed, load times, and overall performance for better user experience.
-    
-- Security Audits and Enhancements: Conducting security assessments and implementing measures to protect websites from cyber threats and vulnerabilities.
-    
-- Accessibility Compliance: Ensuring websites are accessible to users with disabilities and comply with relevant accessibility standards (e.g., WCAG).
-    
-- User Experience (UX) Design: Focusing on creating intuitive, efficient, and enjoyable user experiences through research, prototyping, and testing.
-
-C.- ## Content Management System (CMS) Development: Building custom or utilizing existing platforms like WordPress, Drupal, or Joomla for managing website content.
-
-D. 🧰 Services Included
-Custom website design (no templates or semi-custom options)
-
-Mobile responsiveness
-
-Simple SEO setup
-
-Monthly content swaps (text/images)
-
-Blog or portfolio updates
-
-Technical maintenance (hosting, SSL, CMS updates)
-
-Analytics setup
-
-Email form integrations (Mailchimp, ConvertKit, etc.)
-
-## Responsive Web Design: Ensuring websites adapt and function well across various devices and screen sizes.
-
-
--><!-- ?CONSIDER ^-->
 <MainLayout>
-  <CenterPageBanner
-    BannerTitle="About"
-    paragraph="(Why LC exists)- Web design services focused on landing pages, and content creation for small business brand!"
-  />
-  <!-- ? USE DEFINE ITEMS GRID, MAKE DYNAMIC? v -->
-  <MainGoals />
-  <!-- ? USE DEFINE ITEMS GRID, MAKE DYNAMIC? ^ -->
-  <!-- 
-  <SubjectsBanner
-    title="websites built with..."
-    item1="astro framework "
-    item2="sanity.io "
-    item3="tailwind css"
-    item4="react javascript"
-  /> -->
-  <AboutSection1
-    title="About Me"
-    paragraph1="paragraph1"
-    paragraph2='paragraph2""'
-    paragraph3="paragraph3"
-    paragraph4="paragraph4"
-  />
-
-  <!-- TRANSITION CSS HERE -->
-
-  <div class="bg-">
-    <div class="md:absolute relative"></div>
-    <div id="skewed-transition" class="skewed-wrapper pt-5">
-      <div class="skewed-bg"></div>
-      <div class="content"></div>
-    </div>
-    <div id="color-switch" class="bg-teal text-parchment pt-[120px]">
-      <!-- <AboutSection2
-      title="Various styles"
-      subtitle="NEW AIDA"
-      paragraph1="Before I was struggling with [problem,] and it made me feel [negative emotion]. Now I have acheived this [result], and I feel [positive emotion]."
-    /> -->
+  <h1>about</h1>
+  <div id="wrapper" class="flex justify-center mt-5 pt-5 h-screen">
+    <div id="container" class="w-1/2 pt-5 mt-5">
+      <div id="grid" class="grid grid-cols-3 bg-munsell">
+        <div
+          id="sq1"
+          class="bg-test1 cols-span-1 flex items-center justify-end p-5"
+        >
+          <div id="flex-col" class="flex-col">
+            <h2>Elsa Hovey</h2>
+            <p>description of Running Quail</p>
+            <p>sm</p>
+          </div>
+        </div>
+        <div id="sq2" class="bg-test2 col-span-2 space-y-5 p-5">
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis
+            iste eveniet dolor ullam minus provident laboriosam in, cum neque ab
+            fugiat fugit natus repellat nihil voluptatum, quidem expedita. Nisi,
+            saepe.
+          </p>
+          <p>Lorem i nihil voluptatum, quidem expedita. Nisi, saepe.</p>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis
+            iste eveniet dolor ullam minus provident laboriosam in, cum neque ab
+            fugiat fugit natus repellat nihil voluptatum, quidem expedita. Nisi,
+            saepe. laboriosam in, cum neque ab fugiat fugit natus repellat nihil
+            voluptatum, quidem expedit
+          </p>
+        </div>
+      </div>
     </div>
   </div>
-
-  <ContactMe />
-  <!-- TRANSITION CSS HERE -->
 </MainLayout>
